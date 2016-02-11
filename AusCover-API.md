@@ -24,19 +24,21 @@ Some of these functions may exists in other repositories but together they encap
 
 #### 1. Data download
 
-* Mirror selected files from remote servers, either as a standard process or a one-off
-    * Space/time/regex selector
-    * Index remote (remote server specific)
-    * Index local (file system)
-    * Find difference (mirrored structure)
-    * Download (remote server specific)
+Mirror selected files from remote servers, either as a standard process or a one-off
+
+* Space/time/regex selector
+* Index remote (remote server specific)
+* Index local (file system)
+* Find difference (mirrored structure)
+* Download (remote server specific)
 
 #### 2. Server-side space/time subset
 
-* Wrapper for different file formats
-** GeoTIFF > GDAL
-** netCDF > NCO
-** other > other
+Wrapper for different file formats
+
+* GeoTIFF > GDAL
+* netCDF > NCO
+* other > other
 
 #### 3. Reformatter
 
@@ -58,15 +60,18 @@ Some of these functions may exists in other repositories but together they encap
 
 #### 6. Metadata management
 
-* Consistent information everywhere
-** Landing pages
-** GeoNetwork records
-** Geoserver descriptions
-** CF
-* Management and maintenance
-** Document DB (mongo)
-** Python input/output schema translators
-** JS front end
-** Authentication
+Consistent information everywhere
+
+* Landing pages
+* GeoNetwork records
+* Geoserver descriptions
+* CF
+
+Management and maintenance
+
+* Document DB (mongo)
+* Python input/output schema translators
+* JS front end
+* Authentication
 
 
