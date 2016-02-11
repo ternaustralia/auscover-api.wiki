@@ -1,5 +1,3 @@
-![AusCover logo](http://qld.auscover.org.au/image/logo.png)
-
 ## About
 
 AusCover is a network of remote sensing data product experts and producers in Australia. AusCover is the the remote sensing data facility of the Terrestrial Ecosystem Research Network (TERN, www.tern.org.au).
