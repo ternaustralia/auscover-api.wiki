@@ -4,7 +4,7 @@ AusCover is a network of remote sensing data product experts and producers in Au
 
 AusCover's data and systems network public enables access to science data products outside of institutional firewalls and via standard and interoperable file formats and services.
 
-Low level data access services are: GeoServer and THREDDS.
+Low level data access services are: GeoServer and THREDDS.  
 Interoperable file formats are: GeoTIFF, netCDF4(-CF), PostGIS, and occasionally some other common formats such as shapefiles.
 
 ## Overview
