@@ -22,7 +22,7 @@ Many of these functions could be implemented in multiple ways. And some will be 
 
 Some of these functions may exists in other repositories but together they encapsulate what we want to build.
 
-1. Data download
+#### 1. Data download
 
 * Mirror selected files from remote servers, either as a standard process or a one-off
 ** Space/time/regex selector
@@ -31,32 +31,32 @@ Some of these functions may exists in other repositories but together they encap
 ** Find difference (mirrored structure)
 ** Download (remote server specific)
 
-1. Server-side space/time subset
+#### 2. Server-side space/time subset
 
 * Wrapper for different file formats
 ** GeoTIFF > GDAL
 ** netCDF > NCO
 ** other > other
 
-1. Reformatter
+#### 3. Reformatter
 
 * GeoTIFF > netCDF-CF
 * netCDF-CF > GeoTIFF
 * Any > ASCII/CSV
 
-1. Web-enabled API
+#### 4. Web-enabled API
 
 * Flask/Bottle/nodejs interface (server-side)
 * JS interface (client-side)
 
-1. Formats and services configuration for efficient access
+#### 5. Formats and services configuration for efficient access
 
 * Java memory
 * Image mosaics
 * Internal tiling (geotiff) and chunking (netcdf)
 * WxS (testing, benchmarking, configuration and optimisation in geoserver and thredds)
 
-1. Metadata management
+#### 6. Metadata management
 
 * Consistent information everywhere
 ** Landing pages
