@@ -25,11 +25,11 @@ Some of these functions may exists in other repositories but together they encap
 #### 1. Data download
 
 * Mirror selected files from remote servers, either as a standard process or a one-off
-** Space/time/regex selector
-** Index remote (remote server specific)
-** Index local (file system)
-** Find difference (mirrored structure)
-** Download (remote server specific)
+    * Space/time/regex selector
+    * Index remote (remote server specific)
+    * Index local (file system)
+    * Find difference (mirrored structure)
+    * Download (remote server specific)
 
 #### 2. Server-side space/time subset
 
